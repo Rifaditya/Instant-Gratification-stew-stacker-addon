@@ -1,7 +1,7 @@
 # 🎫 Stew Stacker Addon Tickets & Modular Backlog
 
-<!-- Highest Historical ID: BL-SSA-008 (Next Ticket Must Start at BL-SSA-009) -->
-> **Next Available Ticket ID**: `[BL-SSA-009]`
+<!-- Highest Historical ID: BL-SSA-010 (Next Ticket Must Start at BL-SSA-011) -->
+> **Next Available Ticket ID**: `[BL-SSA-011]`
 
 This directory houses dedicated atomic ticket specifications for **Stew Stacker Addon**.
 
@@ -15,3 +15,4 @@ This directory houses dedicated atomic ticket specifications for **Stew Stacker 
 | [`BL-SSA-006`](BL-SSA-006.md) | `[FEATURE]` | Multi-Era Anchor Port: MC 1.21.1 (Transitional Modern Anchor) | `[HIGH]` | `1.21.1` | `✅ RESOLVED` | [BL-SSA-006.md](BL-SSA-006.md) |
 | [`BL-SSA-007`](BL-SSA-007.md) | `[FEATURE]` | Multi-Era Anchor Port: MC 1.20.1 (Legacy LTS Anchor) | `[HIGH]` | `1.20.1` | `✅ RESOLVED` | [BL-SSA-007.md](BL-SSA-007.md) |
 | [`BL-SSA-008`](BL-SSA-008.md) | `[GOVERNANCE]` | Storefront Reconciliation: Align Mod Pages with Current Public Release | `[HIGH]` | `Platform Pages` | `📌 DEFERRED` | [BL-SSA-008.md](BL-SSA-008.md) |
+| `[BL-SSA-010]` | `[TECH_DEBT]` | Wiki Audit & Update to Latest Version: Stew Stacker Addon | `📌 DEFERRED` | [BL-SSA-010.md](BL-SSA-010.md) |

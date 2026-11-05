@@ -1,186 +1,120 @@
 <p align="center">
-<a href="https://discord.gg/EV99bgAFqb"><img src="https://img.shields.io/badge/Discord-Join_Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="Join Discord"></a>
-<a href="https://modrinth.com/mod/fabric-api"><img src="https://img.shields.io/badge/Requires-Fabric_API-blue?style=for-the-badge&amp;logo=fabric" alt="Requires Fabric API"></a>
-<img src="https://img.shields.io/badge/Environment-Server_&amp;_Client-success?style=for-the-badge" alt="Server &amp; Client">
-<img src="https://img.shields.io/badge/Language-Java_25-orange?style=for-the-badge&amp;logo=java" alt="Java 25">
-<img src="https://img.shields.io/badge/License-GPLv3-green?style=for-the-badge" alt="License GPLv3">
-<img src="https://img.shields.io/badge/Minecraft-26.2+-brightgreen?style=for-the-badge" alt="Minecraft 26.2+">
+  <a href="https://discord.gg/EV99bgAFqb"><img src="https://img.shields.io/badge/Discord-Join_Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="Join Discord"></a>
+  <a href="https://modrinth.com/mod/fabric-api"><img src="https://img.shields.io/badge/Requires-Fabric_API-blue?style=for-the-badge&amp;logo=fabric" alt="Requires Fabric API"></a>
+  <a href="https://curseforge.com/minecraft/mc-mods/dasik-library"><img src="https://img.shields.io/badge/Requires-Dasik_Library-purple?style=for-the-badge" alt="Requires Dasik Library"></a>
+  <a href="https://curseforge.com/minecraft/mc-mods/ig-stack-size-adjuster"><img src="https://img.shields.io/badge/Requires-Stack_Size_Adjuster-orange?style=for-the-badge" alt="Requires Stack Size Adjuster"></a>
+  <img src="https://img.shields.io/badge/Environment-Server_&amp;_Client-success?style=for-the-badge" alt="Server &amp; Client">
+  <img src="https://img.shields.io/badge/License-GPLv3-green?style=for-the-badge" alt="License GPLv3">
 </p>
-<h2>🍲 Stew Stacker Addon</h2>
-<blockquote><p><strong>"Hearty Meals Made Practical. Stack Mushroom Stews, Rabbit Soups, and Suspicious Stews."</strong></p></blockquote>
-<hr>
-<h2>📖 Introduction</h2>
-<p>Minecraft features some of the most charming, rich culinary recipes in gaming: hearty Mushroom Stews, protein-packed Rabbit Stews, Beetroot Soups, and enigmatic Suspicious Stews brewed with wild meadow flowers. Yet almost no survival player ever carries them past the first day. Why? Because bowls of stew cannot stack. Carrying 5 bowls of rabbit stew consumes 5 precious inventory slots, whereas carrying 64 Cooked Beef takes only one.</p>
-<p><strong>Stew Stacker Addon</strong> revitalizes Minecraft's cozy culinary dishes under the <strong>Instant Gratification</strong> design philosophy. It enables all stews and soups to stack up to <strong>16</strong> (or <strong>64</strong>) in inventories, chests, and dispensers. Engineered with secret Suspicious Stew effect preservation (<code>DataComponents.SUSPICIOUS_STEW_EFFECTS</code>), automatic empty bowl recovery, and dispenser feeding station support, stew becomes a premier survival food source.</p>
-<blockquote><p><strong>1 Jar 1 Version Policy:</strong> I build <strong>1 dedicated JAR for each Minecraft version</strong> (e.g. MC 26.2, MC 26.3). Please download the exact build that matches your Minecraft installation. <strong>Addon &amp; Standalone Synergy:</strong> Functions as an optional companion addon for <strong>Stack Size Adjuster</strong> or as a 100% self-contained standalone food mod!</p></blockquote>
-<p>Part of the <strong>Instant Gratification Collection</strong> — mods that respect the player's time.</p>
-<hr>
-<h2>✨ Features</h2>
-<h3>🥣 Full Culinary Stacking (Up to 16 or 64)</h3>
-<ul>
-  <li><strong>All Vanilla Stews Supported:</strong> Mushroom Stew, Rabbit Stew, Beetroot Soup, and Suspicious Stew stack seamlessly up to <strong>16</strong> by default (configurable up to <strong>64</strong>).</li>
-  <li><strong>Suspicious Stew Effect Preservation:</strong> Suspicious stews only stack if they possess the exact same underlying potion effects (e.g. Regeneration from Oxeye Daisy stacks with Oxeye Daisy, but not with Night Vision from Poppies). Zero loss or corruption of secret herbal effects!</li>
-</ul>
-<h3>🌲 Smart Empty Bowl Return Mechanics</h3>
-<ul>
-  <li><strong>Single-Bowl Decrement:</strong> Eating a stew from a stack consumes 1 bowl, restores your hunger and saturation, and returns an empty wooden bowl directly to your inventory.</li>
-  <li><strong>Auto-Stacking Empty Bowls:</strong> Returned bowls automatically merge into any existing stack of wooden bowls in your bag. If your inventory is full, the empty bowl drops cleanly at your feet.</li>
-</ul>
-<h3>🐄 Mooshroom Milking Ergonomics</h3>
-<ul>
-  <li>Right-clicking a Mooshroom or Brown Mooshroom with a stack of empty bowls smoothly milks stew, creating stacked stew bowls directly in your hand.</li>
-  <li>Feed small flowers to Brown Mooshrooms and harvest stacks of custom Suspicious Stews for early-game exploration!</li>
-</ul>
-<hr>
-<h2>📊 Food Efficiency &amp; Nutrition Benchmark</h2>
-<table>
-  <thead>
-    <tr>
-      <th>Dish / Food Item</th>
-      <th>Hunger Restored</th>
-      <th>Saturation Value</th>
-      <th>Vanilla Stack Limit</th>
-      <th>Modded Stack Limit</th>
-      <th>Total Hunger per Slot</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><strong>Rabbit Stew</strong></td>
-      <td>10 (🍗🍗🍗🍗🍗)</td>
-      <td>12.0</td>
-      <td>1 bowl</td>
-      <td><strong>16 bowls</strong></td>
-      <td><strong>160 hunger</strong></td>
-    </tr>
-    <tr>
-      <td><strong>Mushroom Stew</strong></td>
-      <td>6 (🍗🍗🍗)</td>
-      <td>7.2</td>
-      <td>1 bowl</td>
-      <td><strong>16 bowls</strong></td>
-      <td><strong>96 hunger</strong></td>
-    </tr>
-    <tr>
-      <td><strong>Beetroot Soup</strong></td>
-      <td>6 (🍗🍗🍗)</td>
-      <td>7.2</td>
-      <td>1 bowl</td>
-      <td><strong>16 bowls</strong></td>
-      <td><strong>96 hunger</strong></td>
-    </tr>
-    <tr>
-      <td><strong>Cooked Beef</strong></td>
-      <td>8 (🍗🍗🍗🍗)</td>
-      <td>12.8</td>
-      <td>64 steak</td>
-      <td><strong>64 steak</strong></td>
-      <td>512 hunger</td>
-    </tr>
-  </tbody>
-</table>
-<hr>
-<h2>⚙️ Native GameRules &amp; Configuration</h2>
-<p>Configure stew stacking rules dynamically in-game:</p>
-<table>
-  <thead>
-    <tr>
-      <th>GameRule Key</th>
-      <th>Type</th>
-      <th>Default</th>
-      <th>Valid Range</th>
-      <th>Description</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><code>stew_stacker:max_stew_stack</code></td>
-      <td><code>Integer</code></td>
-      <td><code>16</code></td>
-      <td><code>1 – 64</code></td>
-      <td>Maximum stack size for bowls of stew and soup.</td>
-    </tr>
-    <tr>
-      <td><code>stew_stacker:preserve_suspicious_effects</code></td>
-      <td><code>Boolean</code></td>
-      <td><code>true</code></td>
-      <td><code>true / false</code></td>
-      <td>Enforces matching potion effects before allowing suspicious stews to stack.</td>
-    </tr>
-    <tr>
-      <td><code>stew_stacker:bowl_return_behavior</code></td>
-      <td><code>Enum</code></td>
-      <td><code>INVENTORY_OR_DROP</code></td>
-      <td><code>INVENTORY / DROP / VOID</code></td>
-      <td>Handling of empty wooden bowls after eating.</td>
-    </tr>
-  </tbody>
-</table>
-<hr>
-<h2>📖 In-Depth How-To &amp; Gameplay Playbook</h2>
-<h3>Step 1: Installation &amp; Setup</h3>
-<ol>
-  <li>Install <strong>Fabric Loader</strong> and <strong>Fabric API</strong> for Minecraft 26.2+ / 26.3+.</li>
-  <li>Place <code>stew-stacker-addon-x.y.z+<version>.jar</code> into your <code>mods/</code> directory.</li>
-  <li>Launch Minecraft. Bowls of stew in chests and inventories now stack automatically!</li>
-</ol>
-<h3>Step 2: Creating Suspicious Stew Kits</h3>
-<ul>
-  <li>Find a Brown Mooshroom and feed it an <strong>Oxeye Daisy</strong> (for Regeneration) or <strong>Cornflower</strong> (for Jump Boost).</li>
-  <li>Milk it with a stack of empty bowls: you now have a stack of compact, instant-healing meals that rival Golden Apples in the early game!</li>
-</ul>
-<hr>
-<h2>☕ Support &amp; Creator Community</h2>
-<p>I am an independent solo developer creating lightweight, vanilla-enhancing mods that respect your time and game performance. If Stew Stacker Addon warms your campfires, consider supporting future development:</p>
+
+# 🍲 Stew Stacker Addon
+
+> **"Hearty Meals Made Practical. Stack Mushroom Stews, Rabbit Soups, and Suspicious Stews."**
+
+---
+
+## 📖 Introduction
+
+Minecraft features some of the most charming culinary recipes in gaming: hearty Mushroom Stews, protein-packed Rabbit Stews, Beetroot Soups, and enigmatic Suspicious Stews crafted with wild meadow flowers. Yet almost no survival player ever carries them past the first day. Why? Because bowls of stew cannot stack in vanilla Minecraft. Carrying 5 bowls of rabbit stew consumes 5 precious inventory slots, whereas carrying 64 Cooked Beef takes only one.
+
+**Stew Stacker Addon** revitalizes Minecraft's cozy culinary dishes under the **Instant Gratification** design philosophy. As a dedicated companion addon for **Stack Size Adjuster**, it enables all stews and soups to stack up to **16** (or custom limits up to Integer.MAX_VALUE) in inventories, chests, and containers. With full Suspicious Stew effect preservation, automatic empty bowl recovery, and real-time network sync, stew becomes a premier survival food source.
+
+> **1 Jar 1 Version Policy:** I build **1 dedicated JAR for each Minecraft version** (e.g. 1.20.1, 1.21.1, 1.21.11, 26.1.2, 26.2, 26.3+). Please download the exact build that matches your Minecraft installation.
+> 
+> **Companion Addon Requirement:** This mod is designed as a companion addon for **Stack Size Adjuster** and requires **Dasik Library** and **Fabric API**. Both the server and connected clients should have the mod installed for seamless GUI and network synchronization.
+
+Part of the **Instant Gratification Collection** — mods designed to streamline your gameplay and respect your time.
+
+---
+
+## ✨ Features
+
+### 🥣 Full Culinary Stacking (Default: 16)
+- **All Vanilla Stews Supported:** Mushroom Stew, Rabbit Stew, Beetroot Soup, and Suspicious Stew stack seamlessly up to **16** by default (configurable up to **2,147,483,647**).
+- **Suspicious Stew Effect Preservation:** Suspicious stews only stack if they share the exact same underlying potion effect data components (e.g. Regeneration from Oxeye Daisy stacks with Oxeye Daisy, but not with Night Vision from Poppies). Zero loss or mixing of herbal effects!
+
+### 🌲 Smart Empty Bowl Return Mechanics
+- Eating a stew from a stack consumes 1 bowl, restores your hunger and saturation, and returns an empty wooden bowl directly to your inventory.
+- Returned bowls automatically merge into any existing stack of wooden bowls in your bag. If your inventory is completely full, the empty bowl drops cleanly at your feet.
+
+### 🐄 Mooshroom Milking Convenience
+- Right-clicking a Mooshroom or Brown Mooshroom with a stack of empty bowls smoothly milks stew, creating stacked stew bowls directly in your hand.
+- Feed small flowers to Brown Mooshrooms and harvest stacks of custom Suspicious Stews for early-game exploration!
+
+### ⚡ Real-Time Network Sync & Container Refresh
+- Active stew limits synchronize automatically via custom S2C network payloads (`StewLimitSyncPayload`) when a player joins or when GameRules change.
+- Open container and inventory screens immediately refresh with the updated limits without requiring a server reboot.
+
+---
+
+## 📊 Food Efficiency & Nutrition Benchmark
+
+| Dish / Food Item | Hunger Restored | Saturation Value | Vanilla Stack Limit | Modded Stack Limit | Total Hunger per Slot |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **Rabbit Stew** | 10 (🍗🍗🍗🍗🍗) | 12.0 | 1 bowl | **16 bowls** | **160 hunger** |
+| **Mushroom Stew** | 6 (🍗🍗🍗) | 7.2 | 1 bowl | **16 bowls** | **96 hunger** |
+| **Beetroot Soup** | 6 (🍗🍗🍗) | 7.2 | 1 bowl | **16 bowls** | **96 hunger** |
+| **Cooked Beef** | 8 (🍗🍗🍗🍗) | 12.8 | 64 steak | **64 steak** | 512 hunger |
+
+---
+
+## ⚙️ Native GameRules & Configuration
+
+Configure stew stack limits dynamically in-game:
+
+| GameRule Key | Type | Default | Valid Range | Description |
+| :--- | :---: | :---: | :---: | :--- |
+| `stew-stacker-addon:stew_limit` | `Integer` | `16` | `1 – 2,147,483,647` | Maximum stack size for bowls of stew and beetroot soup. |
+
+### 🖥️ In-Game Configuration Screen (ModMenu & YACL)
+If **ModMenu** and **YetAnotherConfigLib (YACL)** are installed, you can configure the stew limit directly from the client title screen or mods menu:
+- Config file: `config/stew-stacker.json` (acts as baseline defaults for newly generated worlds).
+
+---
+
+## ☕ Support & Creator Community
+
+I am an independent solo developer creating lightweight, vanilla-enhancing mods. If Stew Stacker Addon warms your campfires, consider supporting future development:
+
 <p align="center">
-<a href="https://ko-fi.com/rifaditya"><img src="https://img.shields.io/badge/Ko--fi-Support_on_Ko--fi-F16061?style=for-the-badge&amp;logo=ko-fi&amp;logoColor=white" alt="Support on Ko-fi"></a>
-<a href="https://sociabuzz.com/rifaditya"><img src="https://img.shields.io/badge/SocioBuzz-Support_Creator-00A651?style=for-the-badge" alt="Support on SocioBuzz"></a>
-<a href="https://saweria.co/rifaditya"><img src="https://img.shields.io/badge/Saweria-Support_Local-FFA500?style=for-the-badge" alt="Support on Saweria"></a>
+  <a href="https://ko-fi.com/rifaditya"><img src="https://img.shields.io/badge/Ko--fi-Support_on_Ko--fi-F16061?style=for-the-badge&amp;logo=ko-fi&amp;logoColor=white" alt="Support on Ko-fi"></a>
+  <a href="https://sociabuzz.com/rifaditya"><img src="https://img.shields.io/badge/SocioBuzz-Support_Creator-00A651?style=for-the-badge" alt="Support on SocioBuzz"></a>
+  <a href="https://saweria.co/rifaditya"><img src="https://img.shields.io/badge/Saweria-Support_Local-FFA500?style=for-the-badge" alt="Support on Saweria"></a>
 </p>
-<blockquote><p><strong>🇮🇩 Indonesian Local Payment Note:</strong> Indonesian supporters can also support my development work directly using local payment options (<strong>GoPay, OVO, Dana, QRIS, LinkAja</strong>) via <strong>Saweria</strong> or <strong>SocioBuzz</strong>!</p></blockquote>
-<p>Join our official Discord community for live development updates, early test builds, and friendly support:</p>
-<ul>
-  <li>💬 <strong>Discord Community:</strong> <a href="https://discord.gg/EV99bgAFqb" target="_blank" rel="noopener">https://discord.gg/EV99bgAFqb</a></li>
-</ul>
-<hr>
-<h2>📜 Metadata &amp; Permissions</h2>
-<table>
-  <thead>
-    <tr>
-      <th>Property</th>
-      <th>Value</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><strong>Mod Name</strong></td>
-      <td>Stew Stacker Addon</td>
-    </tr>
-    <tr>
-      <td><strong>Namespace / Mod ID</strong></td>
-      <td><code>stew_stacker</code></td>
-    </tr>
-    <tr>
-      <td><strong>License</strong></td>
-      <td>GNU General Public License v3.0 (GPLv3)</td>
-    </tr>
-    <tr>
-      <td><strong>Side Safety</strong></td>
-      <td>Server &amp; Client (Synchronized)</td>
-    </tr>
-    <tr>
-      <td><strong>Source Code</strong></td>
-      <td><a href="https://github.com/Rifaditya/Instant-Gratification-stew-stacker-addon" target="_blank" rel="noopener">GitHub Repository</a></td>
-    </tr>
-    <tr>
-      <td><strong>Issue Tracker</strong></td>
-      <td><a href="https://github.com/Rifaditya/Instant-Gratification-stew-stacker-addon/issues" target="_blank" rel="noopener">GitHub Issues</a></td>
-    </tr>
-  </tbody>
-</table>
-<blockquote><p><strong>📦 Modpack Permissions &amp; Distribution:</strong><br> You are fully welcome to include this mod in any modpack on any platform! However, the mod file must be downloaded directly through official distribution channels (<strong>Modrinth</strong> or <strong>CurseForge</strong>). Re-uploading, mirroring, or redistributing the original mod JAR to third-party mirror sites, scraper portals, or unauthorized launchers is strictly prohibited. <br><br> <strong>⚖️ License &amp; Fork Guidelines (No Zero-Change Re-uploads):</strong><br> This project is open-source under the <strong>GNU GPLv3</strong>. You are fully encouraged to inspect the code, learn from it, and fork the repository to create genuine modifications, substantial feature expansions, or community ports—provided your project remains open-source under GPLv3 with proper attribution.<br> <strong>However, straight 1:1 re-uploads, clone forks with no meaningful functional changes, or re-publishing identical builds under different project names (e.g. to farm downloads or rewards) are strictly forbidden.</strong></p></blockquote>
-<hr>
+
+> **🇮🇩 Indonesian Local Payment Note:** Indonesian supporters can support my work directly via **Saweria** or **SocioBuzz** using **GoPay, OVO, Dana, QRIS, LinkAja**!
+
+Join my official Discord community for development updates, test builds, and feedback:
+- 💬 **Discord Community:** https://discord.gg/EV99bgAFqb
+
+---
+
+## 📜 Metadata & Permissions
+
+| Property | Value |
+| :--- | :--- |
+| **Mod Name** | Stew Stacker Addon |
+| **Namespace / Mod ID** | `stew-stacker-addon` |
+| **License** | GNU General Public License v3.0 (GPLv3) |
+| **Side Safety** | Server & Client (Network Synchronized) |
+| **Required Dependencies** | Fabric API, Dasik Library, Stack Size Adjuster |
+| **Optional Dependencies** | ModMenu, YetAnotherConfigLib (YACL) |
+| **Source Code** | [GitHub Repository](https://github.com/Rifaditya/Instant-Gratification-stew-stacker-addon) |
+| **Issue Tracker** | [GitHub Issues](https://github.com/Rifaditya/Instant-Gratification-stew-stacker-addon/issues) |
+
+> **📦 Modpack Permissions & Distribution:**<br>
+> You are fully welcome to include this mod in any modpack! The mod file must be downloaded directly through official distribution channels (**Modrinth** or **CurseForge**). Re-uploading or mirroring the JAR to third-party scraper sites or unauthorized launchers is strictly prohibited.
+> <br><br>
+> **⚖️ License & Fork Guidelines (No Zero-Change Re-uploads):**<br>
+> This project is open-source under the **GNU GPLv3**. You are free to inspect the code, learn from it, and fork it for genuine modifications or substantial feature additions under GPLv3 with proper attribution.<br>
+> **Straight 1:1 re-uploads, clone forks without meaningful functional additions, or re-publishing identical builds under different project names are strictly forbidden.**
+
+---
+
 <div align="center">
-<strong>Made with ❤️ for the Minecraft community</strong>
-<em>Part of the Instant Gratification Collection</em>
+
+**Made with ❤️ for the Minecraft community**
+
+*Part of the Instant Gratification Collection*
+
 </div>
