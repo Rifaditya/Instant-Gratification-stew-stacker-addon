@@ -11,7 +11,7 @@
         "homepage": "https://github.com/Rifaditya/Instant-Gratification-stew-stacker-addon",
         "sources": "https://github.com/Rifaditya/Instant-Gratification-stew-stacker-addon"
     },
-    "license": "GPL-3.0-or-later",
+    "license": "DSRL-1.0",
     "icon": "assets/stew-stacker-addon/icon.png",
     "environment": "*",
     "entrypoints": {

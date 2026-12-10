@@ -1,4 +1,3 @@
-// Copyright (C) 2026 Dasik (Rifaditya) | GNU GPLv3
 package net.instantgratification.stewstacker;
 
 import net.fabricmc.fabric.api.networking.v1.PacketByteBufs;
@@ -133,12 +132,12 @@ public class StewStackerAddonGameTest {
 
         assertDoesNotThrow(() -> {
             String bowlContent = Files.readString(bowlMixinPath, StandardCharsets.UTF_8);
-            assertTrue(bowlContent.startsWith("// Copyright (C) 2026 Dasik (Rifaditya) | GNU GPLv3"),
-                    "BowlFoodItemMixin.java must have GPLv3 header on line 1");
+            assertFalse((bowlContent).startsWith("// Copyright") || (bowlContent).contains("GNU GPLv3"),
+                    "BowlFoodItemMixin.java must omit stale GPLv3 header on line 1");
 
             String susContent = Files.readString(susMixinPath, StandardCharsets.UTF_8);
-            assertTrue(susContent.startsWith("// Copyright (C) 2026 Dasik (Rifaditya) | GNU GPLv3"),
-                    "SuspiciousStewItemMixin.java must have GPLv3 header on line 1");
+            assertFalse((susContent).startsWith("// Copyright") || (susContent).contains("GNU GPLv3"),
+                    "SuspiciousStewItemMixin.java must omit stale GPLv3 header on line 1");
         });
     }
 }
