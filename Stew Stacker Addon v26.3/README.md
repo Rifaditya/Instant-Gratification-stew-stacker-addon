@@ -45,4 +45,4 @@ See **[Doc Index](Doc/doc.md)** for full system documentation:
 
 ## 📄 License
 
-Distributed under the **GNU General Public License v3.0**. See `LICENSE` for details.
+Distributed under the **[Dasik Source-on-Request License (DSRL v1.0)](https://rifaditya.github.io/DSRL/license.html)**. See `LICENSE` for details.
